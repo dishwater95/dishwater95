@@ -1,4 +1,4 @@
-this is not a place of honor. nothing valued is here
+This is not a place of honor.  Nothing valued is here.
 
 "AI" is just a weapon, and this is where I go plinking.
 
